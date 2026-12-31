@@ -1,18 +1,72 @@
-# React + Vite
+# Countries Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application that allows users to explore countries around the world. It retrieves country information from the countries.dev API and provides features for searching, filtering, and viewing detailed country information.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse countries from around the world.
+- View country flags, names, population, region and capital.
+- Search for countries by name.
+- Filter countries by geographical region.
+- Combine search and region filters.
+- View detailed country information, including:
+  - Population
+  - Region and subregion
+  - Capital city
+  - Top-level domain
+  - Currencies
+  - Languages
+  - Border countries
+- Navigate between countries using their border-country links.
+- Toggle between light and dark mode.
+- Loading and error messages when retrieving country information.
+- Navigate between pages using React Router.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- React
+- JavaScript
+- React Router DOM
+- CSS
+- Vite
+- countries.dev API
 
-Note: This will impact Vite dev & build performances.
+## API
 
-## Expanding the ESLint configuration
+This project uses the [countries.dev API](https://countries.dev/) to retrieve country information.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/VictorCalvin/rest-countries.git
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd rest-countries
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the application for production |
+| `npm run lint`
